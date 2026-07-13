@@ -3,7 +3,7 @@ const Header = () => {
         <nav class="navbar navbar-expand-lg navbar-dark text-bg-dark">
             <div class="container">
                 <a class="navbar-brand" href="#">
-                    My Games
+                    2nd Home Work React
                 </a>
                 <button
                     class="navbar-toggler"
